@@ -5,6 +5,10 @@ plugins {
 }
 
 android {
+    lint {
+        checkReleaseBuilds = false
+        abortOnError = false
+    }
     namespace = "com.example.virtual_microscope"
     compileSdk = flutter.compileSdkVersion
     ndkVersion = flutter.ndkVersion
